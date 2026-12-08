@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="x_tn150_terra_no_2_date" table="x_tn150_terra_nova_elipse_alert" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>x_tn150_terra_no_2_date</element>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_id>36ebc09687ab7a102c7932a70cbb3564</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_tn150_terra_no_2_date</sys_name>
+            <sys_package display_value="Terra Nova - Elipse Integration" source="x_tn150_terra_no_2">d8424ea6fbfef2104d15fb207eefdca7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Terra Nova - Elipse Integration">d8424ea6fbfef2104d15fb207eefdca7</sys_scope>
+            <sys_update_name>sys_choice_x_tn150_terra_nova_elipse_alert_x_tn150_terra_no_2_date</sys_update_name>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Enero</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>83eb049687ab7a102c7932a70cbb35ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>January</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9feb049687ab7a102c7932a70cbb35ec</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Janeiro</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f2eb049687ab7a102c7932a70cbb353c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Febrero</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>43eb049687ab7a102c7932a70cbb35a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Fevereiro</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>67eb449687ab7a102c7932a70cbb352a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>February</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8beb049687ab7a102c7932a70cbb3569</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Marzo</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7aeb049687ab7a102c7932a70cbb3502</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Março</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c3eb049687ab7a102c7932a70cbb357e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>March</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e3eb449687ab7a102c7932a70cbb3522</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>April</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>13eb049687ab7a102c7932a70cbb35f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Abril</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b2eb049687ab7a102c7932a70cbb3538</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Abril</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>faeb049687ab7a102c7932a70cbb350a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>May</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9beb049687ab7a102c7932a70cbb35bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>5</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Mayo</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a3eb449687ab7a102c7932a70cbb351e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>5</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Maio</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>baeb049687ab7a102c7932a70cbb3506</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+            <value>5</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Junio</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1feb049687ab7a102c7932a70cbb35e4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>6</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>June</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4feb049687ab7a102c7932a70cbb3596</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>6</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Junho</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dfeb449687ab7a102c7932a70cbb3511</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>6</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Julho</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>03eb049687ab7a102c7932a70cbb35a3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>7</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>July</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b2ebc09687ab7a102c7932a70cbb3569</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+            <value>7</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Julio</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dbeb049687ab7a102c7932a70cbb35e0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>7</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Agosto</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5feb049687ab7a102c7932a70cbb35e8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>8</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>August</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>72eb049687ab7a102c7932a70cbb3534</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+            <value>8</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Agosto</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b6ebc09687ab7a102c7932a70cbb3563</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:18</sys_updated_on>
+            <value>8</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Setembro</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>47eb049687ab7a102c7932a70cbb3586</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>9</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Septiembre</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cbeb049687ab7a102c7932a70cbb356d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>9</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>September</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cfeb049687ab7a102c7932a70cbb359e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>9</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Octubre</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>63eb449687ab7a102c7932a70cbb351a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>10</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Outubro</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8feb049687ab7a102c7932a70cbb359a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>10</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>October</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dfeb049687ab7a102c7932a70cbb35f0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>10</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Novembro</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>13eb449687ab7a102c7932a70cbb3516</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>11</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>November</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>27eb449687ab7a102c7932a70cbb3526</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:21</sys_updated_on>
+            <value>11</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Noviembre</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dbeb049687ab7a102c7932a70cbb35bf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>11</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Diciembre</label>
+            <language>es</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>07eb049687ab7a102c7932a70cbb3582</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>12</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>December</label>
+            <language>en</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1feb049687ab7a102c7932a70cbb35c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:20</sys_updated_on>
+            <value>12</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>x_tn150_terra_no_2_date</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Dezembro</label>
+            <language>pb</language>
+            <name>x_tn150_terra_nova_elipse_alert</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-12 17:19:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7aeb049687ab7a102c7932a70cbb3565</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-12 17:19:19</sys_updated_on>
+            <value>12</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

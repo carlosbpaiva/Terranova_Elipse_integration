@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2fc20ee6fbfef2104d15fb207eefdca0" extends="sys_import_set_row" label="Elipse Alert" max_length="40" name="x_tn150_terra_nova_elipse_alert" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_date" label="Date" max_length="40" name="u_date" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_area" label="Area" max_length="100" name="u_area" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_data" label="Data" max_length="40" name="u_data" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_type" label="Type" max_length="100" name="u_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_message" label="Message" max_length="4000" name="u_message" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_impact" label="Impact" max_length="100" name="u_impact" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_urgency" label="Urgency" max_length="100" name="u_urgency" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=u_correlation_id" label="Correlation ID" max_length="1000" name="u_correlation_id" type="string"/>
+    </element>
+</database>

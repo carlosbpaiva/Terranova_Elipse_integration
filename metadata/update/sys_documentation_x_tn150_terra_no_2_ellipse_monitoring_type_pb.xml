@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="type" label="Tipo" language="pb" table="x_tn150_terra_no_2_ellipse_monitoring">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>type</element>
+            <help/>
+            <hint/>
+            <label>Tipo</label>
+            <language>pb</language>
+            <name>x_tn150_terra_no_2_ellipse_monitoring</name>
+            <plural>Tipo</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>ewerton.oliveira.edx</sys_created_by>
+            <sys_created_on>2026-03-11 20:06:22</sys_created_on>
+            <sys_id>509863f9872ff6102c7932a70cbb35cd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Tipo</sys_name>
+            <sys_package display_value="Terra Nova - Elipse Integration" source="x_tn150_terra_no_2">d8424ea6fbfef2104d15fb207eefdca7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Terra Nova - Elipse Integration">d8424ea6fbfef2104d15fb207eefdca7</sys_scope>
+            <sys_update_name>sys_documentation_x_tn150_terra_no_2_ellipse_monitoring_type_pb</sys_update_name>
+            <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+            <sys_updated_on>2026-03-11 20:06:22</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

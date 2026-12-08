@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">1648a1e3871132102c7932a70cbb35f6</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>thalita.tome.edx</sys_created_by>
+        <sys_created_on>2026-02-04 13:50:07</sys_created_on>
+        <sys_id>6bc28ee6fbfef2104d15fb207eefdc42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Terra Nova - Elipse Integration" source="x_tn150_terra_no_2">d8424ea6fbfef2104d15fb207eefdca7</sys_package>
+        <sys_updated_by>thalita.tome.edx</sys_updated_by>
+        <sys_updated_on>2026-02-04 13:50:07</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

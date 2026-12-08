@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_script">
+    <sys_transform_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <map display_value="Elipse Alert">fbc28ee6fbfef2104d15fb207eefdccf</map>
+        <order>100</order>
+        <script><![CDATA[(function runTransformScript(source, map, log, target /*undefined onStart*/ ) {
+
+    target.short_description = source.u_message;
+    target.contact_type = 'integration';
+    target.u_incident_type = 'infrastructure';
+    target.category = 'data_center';
+
+    target.u_infrastructure_affected = getCmdbTable(source.u_area);
+    target.assignment_group = getCiSupportGroup(source.u_area);
+    target.u_site = getCiSite(source.u_area);
+
+
+    function getCiInformation(ciName, ciField) {
+        var ciFieldValue = "";
+
+        var grCmdbCi = new GlideRecord('cmdb_ci');
+        grCmdbCi.addQuery('name', ciName);
+        grCmdbCi.query();
+
+        if (grCmdbCi.next()) {
+            ciFieldValue = grCmdbCi.getValue(ciField);
+        }
+
+        return ciFieldValue;
+    }
+
+    function getCmdbTable(ciName) {
+        var tableSysId = "";
+
+        var ciClassName = getCiInformation(ciName, 'sys_class_name');
+
+        var grTableCmdb = new GlideRecord('sys_db_object');
+        grTableCmdb.addQuery('name', ciClassName);
+        grTableCmdb.query();
+
+        if (grTableCmdb.next()) {
+            tableSysId = grTableCmdb.sys_id;
+        }
+
+        return tableSysId;
+    }
+
+    function getCiSupportGroup(ciName) {
+        var ciSupportGroup = getCiInformation(ciName, 'support_group');
+
+        if (ciSupportGroup == "") {
+            ciSupportGroup = '0c587edefba2fe504d15fb207eefdc44'; //TQROSA01_DC_Management
+        }
+
+        return ciSupportGroup;
+    }
+
+    function getCiSite(ciName) {
+        var incSite = "";
+
+        var locationId = getCiInformation(ciName, 'location');
+
+        if (locationId && locationId != "") {
+            var grLocation = new GlideRecord('cmn_location');
+
+            while (locationId) {
+                if (!grLocation.get(locationId)) {
+                    break;
+                }
+
+                var grDataCenter = new GlideRecord('cmdb_ci_datacenter');
+                grDataCenter.addQuery('location', grLocation.sys_id);
+                grDataCenter.setLimit(1);
+                grDataCenter.query();
+
+                if (grDataCenter.next()) {
+                    incSite = grDataCenter.sys_id;
+                }
+
+                locationId = grLocation.parent;
+            }
+        }
+
+        return incSite;
+    }
+
+})(source, map, log, target);]]></script>
+        <sys_class_name>sys_transform_script</sys_class_name>
+        <sys_created_by>thalita.tome.edx</sys_created_by>
+        <sys_created_on>2026-02-04 14:07:41</sys_created_on>
+        <sys_id>db650e6efbfef2104d15fb207eefdcd8</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>onBefore</sys_name>
+        <sys_package display_value="Terra Nova - Elipse Integration" source="x_tn150_terra_no_2">d8424ea6fbfef2104d15fb207eefdca7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Terra Nova - Elipse Integration">d8424ea6fbfef2104d15fb207eefdca7</sys_scope>
+        <sys_update_name>sys_transform_script_db650e6efbfef2104d15fb207eefdcd8</sys_update_name>
+        <sys_updated_by>ewerton.oliveira.edx</sys_updated_by>
+        <sys_updated_on>2026-03-17 12:39:49</sys_updated_on>
+        <when>onBefore</when>
+    </sys_transform_script>
+</record_update>
